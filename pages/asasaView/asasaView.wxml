@@ -1,0 +1,33 @@
+<view class="page">
+  <view class="hero">
+    <view class="hero-title">Study Dashboard</view>
+    <view class="hero-sub">Explore resources and track focus.</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">My Subjects</view>
+    <view class="card-sub">Tap a subject to view details.</view>
+  </view>
+  <scroll-view class="scroll-x" scroll-x enable-flex enhanced show-scrollbar="{{false}}">
+    <view class="scroll-item" wx:for="{{subjects}}" wx:key="*this" style="background: {{item.grad}};" bindtap="showSubject" data-index="{{index}}">
+      <text class="scroll-item-num">{{item.icon}}</text><text class="scroll-item-label">{{item.name}}</text>
+    </view>
+  </scroll-view>
+
+  <view class="card">
+    <view class="card-title">Daily Motivation</view>
+  </view>
+  <swiper class="swiper" indicator-dots indicator-color="rgba(255,255,255,0.4)" indicator-active-color="#FFFFFF" autoplay interval="3000" duration="500" circular>
+    <swiper-item wx:for="{{quotes}}" wx:key="*this">
+      <view class="banner" style="background: {{item.grad}};"><text class="banner-title">{{item.title}}</text><text class="banner-sub">{{item.sub}}</text></view>
+    </swiper-item>
+  </swiper>
+
+  <view class="card">
+    <view class="card-title">Focus Session</view>
+    <view class="card-sub">Drag the timer block to keep it active.</view>
+  </view>
+  <movable-area class="movable-area">
+    <movable-view class="movable-box" direction="all" inertia damping="20" friction="2"><text class="movable-text">Drag</text></movable-view>
+  </movable-area>
+</view>

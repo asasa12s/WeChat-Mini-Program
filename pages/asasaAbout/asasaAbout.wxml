@@ -1,0 +1,28 @@
+<view class="page">
+  <view class="hero profile">
+    <view class="avatar">AS</view>
+    <view class="profile-name">{{userName}}</view>
+    <view class="profile-meta">Student Card · 2520230033</view>
+  </view>
+
+  <view class="card">
+    <view class="row">
+      <view class="card-title">My Task Manager</view>
+      <view class="chip">{{todoList.length}} Tasks</view>
+    </view>
+    <view class="input-row mt">
+      <input class="todo-input" placeholder="Add a new task..." value="{{newItem}}" bindinput="onInput" bindconfirm="addItem" />
+      <button class="todo-btn" bindtap="addItem">Add</button>
+    </view>
+    <view class="todo-list mt">
+      <view class="todo-item {{item.done ? 'todo-done' : ''}}" wx:for="{{todoList}}" wx:key="id">
+        <view class="todo-left" bindtap="toggleDone" data-index="{{index}}">
+          <view class="checkbox {{item.done ? 'checked' : ''}}"><text wx:if="{{item.done}}">✓</text></view>
+          <text class="todo-text">{{item.text}}</text>
+        </view>
+        <view class="todo-delete" bindtap="removeItem" data-index="{{index}}">✕</view>
+      </view>
+      <view wx:if="{{todoList.length === 0}}" class="todo-empty">No tasks yet!</view>
+    </view>
+  </view>
+</view>

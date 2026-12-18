@@ -1,0 +1,26 @@
+<view class="page">
+  <view class="hero">
+    <view class="hero-title">Daily Goals</view>
+    <view class="hero-sub">Slide or tap to set your targets.</view>
+  </view>
+
+  <view class="card">
+    <view class="row"><view class="card-title">01 · Study Hours</view><view class="chip">{{study}} / 10h</view></view>
+    <slider class="mt" min="0" max="10" value="{{study}}" activeColor="#4F6EF7" backgroundColor="#E8ECF4" block-size="24" bindchange="onSlider1" />
+  </view>
+
+  <view class="card">
+    <view class="row"><view class="card-title">02 · Water Intake</view><view class="chip chip-rose">{{water}} / 10 cups</view></view>
+    <slider class="mt" min="0" max="10" value="{{water}}" activeColor="#F43F5E" backgroundColor="#FDE8EC" block-size="26" block-color="#E11D48" bindchange="onSlider2" />
+  </view>
+
+  <view class="card">
+    <view class="row"><view class="card-title">03 · Exercise Steps</view><view class="chip chip-teal">{{steps}} / 10k</view></view>
+    <slider class="mt" min="0" max="10" value="{{steps}}" activeColor="#10B981" backgroundColor="#E6F7F0" block-size="22" block-color="#0E9F6E" bindchange="onSlider3" />
+  </view>
+
+  <view class="card">
+    <view class="row"><view class="card-title">04 · Sleep</view><view class="chip chip-violet">{{sleep}} / 10h</view></view>
+    <slider class="mt" min="0" max="10" value="{{sleep}}" activeColor="#8B5CF6" backgroundColor="#EDE7FE" block-size="24" block-color="#7C3AED" bindchange="onSlider4" />
+  </view>
+</view>

@@ -1,0 +1,29 @@
+<view class="login-page">
+  <view class="login-box">
+    <view class="login-title">{{isLogin ? 'Welcome Back' : 'Create Account'}}</view>
+    
+    <!-- Username Input -->
+    <view class="input-group">
+      <input class="login-input {{usernameError ? 'input-error' : ''}}" placeholder="Username" bindinput="onInputUser" />
+      <view class="error-text" wx:if="{{usernameError}}">{{errorMsg}}</view>
+    </view>
+
+    <!-- Password Input with Professional Eye Icon -->
+    <view class="input-group">
+      <view class="password-wrapper {{passwordError ? 'input-error' : ''}}">
+        <input class="login-input-pass" placeholder="Password" password="{{!showPassword}}" bindinput="onInputPass" />
+        
+        <view class="eye-icon" bindtap="togglePassword">
+          <image class="eye-img" src="{{showPassword ? eyeOpen : eyeClosed}}" mode="aspectFit" />
+        </view>
+      </view>
+      <view class="error-text" wx:if="{{passwordError}}">{{errorMsg}}</view>
+    </view>
+
+    <button class="login-btn" bindtap="handleAuth">{{isLogin ? 'Sign In' : 'Sign Up'}}</button>
+    
+    <view class="toggle-text" bindtap="toggleMode">
+      {{isLogin ? 'Need an account? Sign Up' : 'Already have an account? Sign In'}}
+    </view>
+  </view>
+</view>

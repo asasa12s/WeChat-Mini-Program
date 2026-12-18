@@ -1,0 +1,25 @@
+.btn { 
+    width: 100%; 
+    height: 80rpx; /* Reduced from 96rpx to 80rpx */
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    padding: 0; 
+    margin: 0; 
+    border: none; 
+    border-radius: 40rpx; /* Reduced proportionally to keep the perfect pill shape */
+    font-size: 28rpx; /* Slightly smaller font to match the new height */
+    font-weight: 600; 
+    color: #ffffff; 
+    transition: all 0.22s ease; 
+  }
+  .btn::after { border: none; }
+  
+  .btn-asasa2520230033-1 { background: #4F6EF7; box-shadow: 0 8rpx 20rpx rgba(79, 110, 247, 0.3); }
+  .btn-asasa2520230033-1-hover { transform: scale(0.95); opacity: 0.8; }
+  
+  .btn-asasa2520230033-2 { background: #10B981; box-shadow: 0 8rpx 20rpx rgba(16, 185, 129, 0.3); }
+  .btn-asasa2520230033-2-hover { transform: translateY(4rpx); opacity: 0.8; }
+  
+  .btn-asasa2520230033-3 { background: #8B5CF6; box-shadow: 0 8rpx 20rpx rgba(139, 92, 246, 0.3); }
+  .btn-asasa2520230033-3-hover { transform: rotate(-2deg) scale(0.97); opacity: 0.8; }

@@ -1,0 +1,16 @@
+/* Base styles for custom bars */
+.bar-track { height: 20rpx; border-radius: 100rpx; background: #F1F5F9; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 100rpx; transition: width 0.6s ease; }
+
+/* Style 2: Pink to Orange Gradient */
+.bar-gradient { background: linear-gradient(90deg, #F43F5E, #FB923C); }
+
+/* Style 3: Solid Green */
+.bar-solid { background: #10B981; }
+
+/* Style 4: Purple Segmented Blocks */
+.segmented-track { display: flex; justify-content: space-between; height: 20rpx; }
+.segment { flex: 1; margin: 0 2rpx; background: #F1F5F9; border-radius: 4rpx; transition: all 0.3s ease; }
+.segment:first-child { margin-left: 0; }
+.segment:last-child { margin-right: 0; }
+.segment-on { background: #8B5CF6; }

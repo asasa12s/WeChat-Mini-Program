@@ -1,0 +1,32 @@
+{
+    "pages": [
+      "pages/login/login",
+      "pages/asasaSlider/asasaSlider",
+      "pages/asasaProgress/asasaProgress",
+      "pages/asasaButton/asasaButton",
+      "pages/asasaView/asasaView",
+      "pages/asasaAbout/asasaAbout"
+    ],
+    "window": {
+      "backgroundColor": "#F3F5FB",
+      "backgroundTextStyle": "dark",
+      "navigationBarBackgroundColor": "#F3F5FB",
+      "navigationBarTitleText": "Asasa Project",
+      "navigationBarTextStyle": "black"
+    },
+    "tabBar": {
+      "color": "#8A91A3",
+      "selectedColor": "#4F6EF7",
+      "backgroundColor": "#FFFFFF",
+      "borderStyle": "white",
+      "list": [
+        { "pagePath": "pages/asasaSlider/asasaSlider", "text": "Sliders", "iconPath": "images/tab1.png", "selectedIconPath": "images/tab1-active.png" },
+        { "pagePath": "pages/asasaProgress/asasaProgress", "text": "Progress", "iconPath": "images/tab2.png", "selectedIconPath": "images/tab2-active.png" },
+        { "pagePath": "pages/asasaButton/asasaButton", "text": "Buttons", "iconPath": "images/tab3.png", "selectedIconPath": "images/tab3-active.png" },
+        { "pagePath": "pages/asasaView/asasaView", "text": "Views", "iconPath": "images/tab4.png", "selectedIconPath": "images/tab4-active.png" },
+        { "pagePath": "pages/asasaAbout/asasaAbout", "text": "About", "iconPath": "images/tab5.png", "selectedIconPath": "images/tab5-active.png" }
+      ]
+    },
+    "style": "v2",
+    "sitemapLocation": "sitemap.json"
+  }

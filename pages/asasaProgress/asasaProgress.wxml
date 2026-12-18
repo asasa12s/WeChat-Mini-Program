@@ -1,0 +1,50 @@
+<view class="page">
+  <view class="hero">
+    <view class="hero-title">Today's Progress</view>
+    <view class="hero-sub">Pull down to refresh your stats.</view>
+  </view>
+
+  <!-- Style 1: Native Bar (Blue) -->
+  <view class="card">
+    <view class="row">
+      <view class="card-title">Study Session</view>
+      <view class="chip">{{p1}}%</view>
+    </view>
+    <view class="mt">
+      <progress percent="{{p1}}" stroke-width="12" activeColor="#4F46E5" backgroundColor="#F1F5F9" active-mode="forwards" border-radius="10"></progress>
+    </view>
+  </view>
+
+  <!-- Style 2: Gradient Bar (Pink to Orange) -->
+  <view class="card">
+    <view class="row">
+      <view class="card-title">Water Intake</view>
+      <view class="chip chip-rose">{{p2}}%</view>
+    </view>
+    <view class="bar-track mt">
+      <view class="bar-fill bar-gradient" style="width: {{p2 + '%'}};"></view>
+    </view>
+  </view>
+
+  <!-- Style 3: Solid Bar (Green) -->
+  <view class="card">
+    <view class="row">
+      <view class="card-title">Exercise Goal</view>
+      <view class="chip chip-teal">{{p3}}%</view>
+    </view>
+    <view class="bar-track mt">
+      <view class="bar-fill bar-solid" style="width: {{p3 + '%'}};"></view>
+    </view>
+  </view>
+
+  <!-- Style 4: Segmented Blocks (Purple) -->
+  <view class="card">
+    <view class="row">
+      <view class="card-title">Sleep Tracker</view>
+      <view class="chip chip-violet">{{p4}}%</view>
+    </view>
+    <view class="segmented-track mt">
+      <view class="segment {{index < (p4 / 10) ? 'segment-on' : ''}}" wx:for="{{[1,2,3,4,5,6,7,8,9,10]}}" wx:key="*this"></view>
+    </view>
+  </view>
+</view>
